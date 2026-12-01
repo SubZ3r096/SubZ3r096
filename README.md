@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy Alex Andrés Galeano López
 
-<!--
-**SubZ3r096/SubZ3r096** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mi
 
-Here are some ideas to get you started:
+Estudiante de Ingeniería en Sistemas con experiencia en la gestión y el
+desarrollo de software de aplicaciones. Tengo habilidades para el trabajo
+en equipo, aprendo rápido y me adapto con facilidad a diferentes tareas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+- **Móvil:** Flutter · Dart · BLoC
+- **Escritorio:** C# · .NET
+- **Bases de datos:** Firebase (Firestore) · PLSQL Developer · SQL Server Management Studio 19
+- **Herramientas:** Git · GitHub · Visual Studio · VS Code
+
+
+## Proyectos destacados
+
+- [SaborCasa](https://github.com/SubZ3r096/saborcasa): aplicación de comida a domicilio y reservaciones en restaurante, hecha con Flutter, Firebase y BLoC Architecture.
+
+## Contacto
+
+- LinkedIn: [Alex Andrés Galeano López](https://www.linkedin.com/in/alex-andr%C3%A9s-galeano-l%C3%B3pez-2b7868393/)
+- Correo: andresgaleano250@gmail.com
